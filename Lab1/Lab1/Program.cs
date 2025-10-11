@@ -1,5 +1,5 @@
 ﻿/*
-// 1.1 Pętla while
+1.1 Pętla while
 
 using System.Dynamic;
 
@@ -10,7 +10,7 @@ while (count < 5)
     count++
 }
 
-// Zad 1
+Zadanie 1
 string password;
 do
 {
@@ -21,7 +21,7 @@ do
 } while (password !="admin123");
 Console.WriteLine("Zalogowano pomyślnie! ");
 
-//1.2 Pętla do...while
+1.2 Pętla do...while
 string password;
 do
 {
@@ -32,7 +32,7 @@ do
 } while (password !="admin123");
 Console.WriteLine("Zalogowano pomyślnie! ");
 
-/ Zad 2
+Zadanie 2
 int number;
 do
 {
@@ -49,7 +49,7 @@ do
     }
 } while (number <=0);
 
-/*
+
 1.3 Pętla foreach
 string[] fruits = { "jabłko", "banan", "gruszka" };
 foreach (string fruit in fruits)
@@ -63,3 +63,4 @@ foreach (string city in cities)
     Console.WriteLine($"City: {city}");
 }
 */
+
