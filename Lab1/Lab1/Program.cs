@@ -15,9 +15,9 @@ string password;
 do
 {
     Console.Write("Podaj hasło: ");
-    password = Console.ReadLine(); 
-    
-    
+    password = Console.ReadLine();
+
+
 } while (password !="admin123");
 Console.WriteLine("Zalogowano pomyślnie! ");
 
@@ -26,9 +26,9 @@ string password;
 do
 {
     Console.Write("Podaj hasło: ");
-    password = Console.ReadLine(); 
-    
-    
+    password = Console.ReadLine();
+
+
 } while (password !="admin123");
 Console.WriteLine("Zalogowano pomyślnie! ");
 
@@ -62,5 +62,32 @@ foreach (string city in cities)
 {
     Console.WriteLine($"City: {city}");
 }
-*/
 
+
+const int requiredLoginAge = 14;
+const int requiredAddCard = 18;
+const string accessDenied =" You must be at least 14 years old.";
+const string accessAllowed = "Welcome to shop.";
+const string addCardRestriction = "You must be 18 years old to register a SIM card";
+
+int age;
+
+    Console.WriteLine("What is your age?");
+    string usernumber = Console.ReadLine();
+    int.TryParse(usernumber, out age);
+    if(age >= requiredAddCard || age<requiredAddCard)
+    {
+        Console.WriteLine(accessAllowed);
+        Console.WriteLine(addCardRestriction);
+    }
+    else if (age >= requiredLoginAge)
+    {
+        Console.WriteLine(accessAllowed);
+    }
+    else
+    {
+        Console.WriteLine(accessDenied);
+    }
+
+
+*/
